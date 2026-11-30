@@ -34,13 +34,15 @@ Anexe `HISTORICO_ACADEMICO.md` e `INSTRUCOES_PARA_IA.md` (ou cole o link deste r
 | Disciplina | Atividade | Situação | Registro |
 |---|---|---|---|
 | LIAA | Dataset do Ignis Alert (13 etapas, 1.388 imagens) | Concluída | [LIAA/01_dataset_ignis_alert.md](LIAA/01_dataset_ignis_alert.md) |
-| LIAA | Treino de 3 redes e teste de atalho | Concluída | [LIAA/02_treino_e_teste_de_atalho.md](LIAA/02_treino_e_teste_de_atalho.md) |
+| LIAA | Treino de 3 redes, teste de atalho, negativos difíceis e robustez (cor, cinza, Grad-CAM) | Concluída | [LIAA/02_treino_e_teste_de_atalho.md](LIAA/02_treino_e_teste_de_atalho.md) |
+| LIAA | Experimento para reduzir a dependência de cor (Etapa 17) | **Pronto para rodar** | [LIAA/02_treino_e_teste_de_atalho.md](LIAA/02_treino_e_teste_de_atalho.md) |
 | LIAA | Vídeos (retrospectiva de 2 min e curta em estilo LEGO) | Retrospectiva no site; curta LEGO a confirmar | [LIAA/03_videos.md](LIAA/03_videos.md) |
 | LIAA + LEAS | Apresentação final (21/11/2026) | Apresentada; gravação legendada | [LIAA/04_apresentacao_final.md](LIAA/04_apresentacao_final.md) |
 | LEAS | Tarefa 7: LLMs reproduzem os selos de um artefato? | Entregue (set. 2026) | [LEAS/01_tarefa_7.md](LEAS/01_tarefa_7.md) |
 | LEAS | Tarefa 8: robustez das avaliações da T7 | Em andamento (23/11/2026) | [LEAS/02_tarefa_8.md](LEAS/02_tarefa_8.md) |
 | LEAS | Benchmark parametrizável do Ignis Alert | Concluído (19/11/2026) | [LEAS/03_benchmark.md](LEAS/03_benchmark.md) |
-| — | Apresentação: dicas práticas de uso de IA e agentes | **A fazer** | [atividades/apresentacao_dicas_ia.md](atividades/apresentacao_dicas_ia.md) |
+| — | Apresentação: dicas práticas de uso de IA e agentes | **Em preparação** (próxima apresentação) | [atividades/apresentacao_dicas_ia.md](atividades/apresentacao_dicas_ia.md) |
+| LIAA + LEAS | Feedback do professor de 30/11 | Registrado, com o que foi feito em cada ponto | [enunciados/feedback_professor_30-11.md](enunciados/feedback_professor_30-11.md) |
 
 ## Repositórios relacionados
 

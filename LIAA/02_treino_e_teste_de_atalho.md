@@ -43,6 +43,34 @@ Maior queda: 2,5 pontos. **Não há sinal de que as redes usem o formato no luga
 - ResNet18 perdeu um fogo evidente por pouco (53% contra limiar de 58,5%): erro de limiar.
 - Alarme falso da DenseNet121: árvore de outono alaranjada.
 
+## Robustez (Etapas 14 e 15, 25–26/11) — o achado central
+
+O professor destacou, no feedback de 30/11, que este é o resultado **mais importante** do trabalho, mais valioso que o 99%:
+
+| Teste | Resultado |
+|---|---|
+| Classificador que só olha o histograma de cor | **91,3%** de acurácia no mesmo teste (recall de fogo 98,2%) |
+| EfficientNet-B0 com a imagem em tons de cinza | recall de fogo cai de **99,1% para 25%** |
+| Alarme falso em negativos difíceis (EfficientNet-B0) | **pôr do sol 6/27 = 22%** (intervalo de 95%: 10,6% a 40,8%); luzes à noite 9,5%; cenas comuns da mesma fonte ~1% |
+| Pares de mesma cena / mesmo incêndio (CLIP + revisão cega) | 4 + 30 pares; sem eles, o teste continua em 99,0% |
+
+**Leitura:** a maior parte do acerto vem da cor ("laranja = fogo"), e o alarme falso no pôr do sol é consequência direta disso. Em cinza a queda é em parte esperada (a rede nunca viu cinza), e a cor é uma pista legítima; o objetivo é reduzir a dependência **exclusiva** da cor.
+
+## Experimento em andamento: reduzir a dependência de cor (Etapa 17)
+
+Pedido do professor em 30/11. Um experimento de cada vez, sempre comparando com o treino atual:
+
+1. **(a) Aumento de cor — pronto para rodar.** Mesmo treino, mais variação forte de matiz e saturação e 25% das imagens em cinza, só no treino. Comandos, na raiz do `dataset_ignis_alert`:
+   ```powershell
+   .\.venv\Scripts\python.exe scripts\12_treinar.py --rede efficientnet_b0 --aumento cor
+   .\.venv\Scripts\python.exe scripts\14b_avaliar_negativos.py --revisao relatorios\14_negativos\revisao_negativos_preenchida.csv --redes efficientnet_b0 --sufixo cor
+   .\.venv\Scripts\python.exe scripts\15c_teste_cinza.py --redes efficientnet_b0 --sufixo cor
+   .\.venv\Scripts\python.exe scripts\17_comparar_cor.py
+   ```
+   O treino leva até ~1 h na CPU. O número a acompanhar é o **alarme falso no pôr do sol, sem perder recall de fogo no teste principal**.
+2. **(b) Negativos laranja no treino** (pôr do sol, nascer do sol, luzes de cidade, outono), separados dos que ficam para teste. A fazer depois de (a).
+3. Depois de cada mudança: repetir o teste em cinza, os negativos difíceis e o Grad-CAM.
+
 ## Decisão
 
 **EfficientNet-B0 vai para o aplicativo**: mesmo F2 da DenseNet121 e cerca de 3 vezes mais rápida (35 ms contra ~97 ms por imagem na CPU, campanha `custo` do benchmark). A DenseNet121 fica como referência de robustez.

@@ -47,8 +47,9 @@ Montar um dataset confiável para classificar imagens em **Fogo** e **Sem Fogo**
 
 - **1.388 imagens**: 751 com fogo e 637 sem fogo.
 - Divisão: **971 treino, 210 validação, 207 teste**, por grupo de duplicatas.
-- Fontes (Kaggle): `phylake1337/fire-dataset` (999 arquivos) e `cristiancristancho/forest-fire-image-dataset` (11.034 arquivos, dos quais **400** entraram, escolhidos por k-centros entre os sugeridos como floresta sem fogo e revisados).
-- Floresta empatada: **510 com fogo e 510 sem fogo**.
+- Fontes (Kaggle): `phylake1337/fire-dataset` (999 arquivos, CC0) e `cristiancristancho/forest-fire-image-dataset` (11.034 arquivos, licença GPL 2 confirmada em 26/11; **400** entraram, escolhidos por k-centros).
+- Floresta: **511 com fogo e 579 sem fogo**, depois da revisão humana das 400 imagens da 2ª fonte (24 a 26/11).
+- Ficha completa do dataset: `DATASHEET.md` no repositório (versão pública v1.0, com manifesto SHA-256).
 - Pesos do sorteio: com fogo passou de 54,1% para 50%; sem fogo, de 45,9% para 50%. Validação e teste mantêm a distribuição real.
 - Ainda há poucas cenas urbanas sem fogo no treino (3 casas, 4 prédios, 13 cenas de cidade). Peso não cria exemplos.
 
@@ -74,6 +75,9 @@ O código dos scripts e das páginas de revisão foi gerado com o Claude (Anthro
 - Chegar a mil imagens por classe e por ambiente (pedido de 06/11).
 - Pelo menos 30% de negativos difíceis no "sem fogo" (proposta de 20/10).
 
-- Conferência humana completa dos 400 rótulos da segunda fonte.
-- Confirmar a licença da segunda fonte.
-- Mais imagens urbanas sem fogo.
+- ~~Conferência humana completa dos 400 rótulos da segunda fonte~~ — **feita em 24–26/11**: fogo igual à IA em 399 de 400; ambiente errado em 87.
+- ~~Confirmar a licença da segunda fonte~~ — **GPL 2**, confirmada em 26/11.
+- Agrupar na divisão os 34 pares de mesma cena ou mesmo incêndio (Etapa 15a; previsto para a v1.2).
+- Kappa entre revisoras: a Maria Heduarda revisar às cegas 100 imagens já revisadas (pedido de 30/11).
+- Guia de rotulagem com exemplos claros de "floresta" e "outros" (o ambiente foi a parte mais difícil).
+- Mais imagens urbanas sem fogo; conjunto externo, de outra fonte, com 100 a 200 imagens rotuladas pela dupla.

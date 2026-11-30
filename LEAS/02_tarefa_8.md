@@ -25,6 +25,7 @@ Repetir a avaliação da T7 com **o mesmo artefato, as mesmas instruções e, de
 ## Pendências
 
 - **Apresentar os resultados em aula, não só o link do repositório** (cobrança do professor em 06/11).
+- **Abrir a apresentação com um slide** que diga qual é o artefato (IoT-ID, `sbrc26_fingerprint`, SBRC 2026), quais LLMs e versões exatas foram usadas e quais selos cada uma deu, ao lado dos selos oficiais (feedback de 30/11: o nome do artefato não foi dito no vídeo).
 
 - Concluir a análise das rodadas T8-C-01 e T8-C-02 e preencher as fichas.
 - Rodadas das outras LLMs. O escopo final (quais LLMs foram repetidas e por quê) está registrado no protocolo; conferir antes da entrega.

@@ -21,11 +21,15 @@ Montada a partir dos commits dos repositórios e das conversas registradas. Data
 | 21/11/2026 | LIAA + LEAS | Apresentação final pelo Google Meet; gravação legendada | gravação |
 | 23/11/2026 | LEAS | Tarefa 8: protocolo, verificação do artefato e rodadas do Claude | conversa |
 | 23/11/2026 | — | Enunciado da apresentação de dicas de IA; histórico migrado para este repositório | este repositório |
+| 24–26/11/2026 | LIAA | Revisão humana cega das 400 imagens da 2ª fonte; negativos difíceis (Etapa 14); robustez: cor, cinza, Grad-CAM, pares por CLIP (Etapa 15); privacidade e versão pública v1.0 (Etapa 16); DATASHEET e guia de rotulagem | commits |
+| 26/11/2026 | LIAA | Site em três idiomas; vídeo do semestre | commits |
+| 30/11/2026 | LIAA + LEAS | Feedback do professor: dependência de cor como achado central; próximos experimentos | [feedback](enunciados/feedback_professor_30-11.md) |
+| 30/11/2026 | LIAA | Etapa 17 (experimento de cor) preparada; README e site alinhados ao DATASHEET | commit |
 
 ## Próximas datas
 
 | Data | O quê |
 |---|---|
 | A preencher | Entrega da Tarefa 8 |
-| A preencher | Apresentação de dicas de uso de IA |
+| Próxima aula | Apresentação de dicas de uso de IA + primeiro resultado do experimento de cor (alarme falso no pôr do sol) |
 | A preencher | Vídeo com a diferença entre as LLMs (combinado na apresentação final) |

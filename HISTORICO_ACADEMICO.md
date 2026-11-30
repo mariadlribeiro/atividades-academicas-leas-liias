@@ -116,6 +116,8 @@ Anexe este arquivo (ou o link do repositório) à nova conversa e use os prompts
 | 23/11/2026 | — | Histórico migrado para este repositório (versão 2) | Concluído |
 | 23/11/2026 | — | Enunciados, materiais, instruções para IA, glossário e linha do tempo | Concluído |
 | 23/11/2026 | LIAA + LEAS | Acompanhamento do professor e proposta de 20/10 registrados, com comparação | Concluído |
+| 24–26/11/2026 | LIAA | Revisão humana das 400; negativos difíceis; robustez (cor, cinza, Grad-CAM); v1.0 pública; vídeo do semestre | Concluído |
+| 30/11/2026 | LIAA + LEAS | Feedback do professor registrado; Etapa 17 (cor) pronta para rodar | Em andamento |
 
 ## 7. Observações
 

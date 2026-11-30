@@ -6,11 +6,32 @@
 | Tipo | Individual, apresentada em aula |
 | Entrega | Slides ou material da apresentação (arquivo ou link) |
 | Prazo | A confirmar |
-| Situação | **A fazer** |
+| Situação | **Em preparação** — apresentar na próxima aula (encaminhamento de 30/11) |
 
 ## Enunciado
 
 Texto completo em [enunciados/apresentacao_dicas_ia.md](../enunciados/apresentacao_dicas_ia.md). Em resumo: apresentação individual, em aula, com dicas práticas de uso de IA e/ou agentes a partir da própria experiência; se possível com demonstração ao vivo, ferramentas com links, o que funcionou, o que não funcionou e quanto tempo a IA economizou.
+
+## Orientação do professor (feedback de 30/11)
+
+> O repositório está muito bem organizado e é, em si, uma boa dica (um histórico e um arquivo de instruções anexados a cada conversa nova, para manter o contexto entre as ferramentas). [...] A apresentação precisa transformar esse material em dicas práticas: escolham três ou quatro exemplos reais [...], mostrem o prompt usado, o que funcionou, o que deu errado e uma estimativa do tempo economizado, se possível com uma demonstração ao vivo.
+
+## Roteiro proposto: 5 dicas, cada uma com um caso real
+
+Para cada dica: **prompt usado → o que funcionou → o que deu errado → tempo economizado (estimativa) → demonstração**.
+
+| # | Dica | Caso real | Demonstração ao vivo | Tempo economizado |
+|---|---|---|---|---|
+| 0 | **Dê memória à IA com arquivos, não com a conversa** | Este repositório: `HISTORICO_ACADEMICO.md` + `INSTRUCOES_PARA_IA.md` anexados a cada conversa, no ChatGPT e no Claude | Abrir uma conversa nova, anexar os dois arquivos e pedir "o que falta para a LEAS?" | _a preencher_ |
+| 1 | **Escreva as regras antes de pedir o trabalho** | As 6 regras do dataset ("nunca mexer nos originais", "fumaça não é fogo"), respeitadas em 17 etapas | Mostrar as regras e um script que recusa dividir um grupo de duplicatas | _a preencher_ |
+| 2 | **A IA sugere, a pessoa decide — e às cegas** | Página de revisão com auditoria cega: a IA acertou o fogo em 399 de 400, mas errou o ambiente em 87 de 400 | Abrir a página de revisão e marcar 3 imagens | _a preencher_ |
+| 3 | **Desconfie do 99%: peça à IA para tentar te derrubar** | Classificador só de cor acerta 91,3%; em cinza a rede cai para 25%; pôr do sol vira alarme | Mostrar uma foto de pôr do sol com o Grad-CAM no céu laranja | _a preencher_ |
+| 4 | **LLMs diferentes, respostas diferentes: registre versão e acesso** | Tarefas 7 e 8: o mesmo prompt deu selos diferentes; uma LLM nem acessou o artefato; outra aceitou os números dos autores sem reproduzir | Tabela das LLMs × selos oficiais | _a preencher_ |
+| 5 | **Vídeo e legenda com IA: ótimo rascunho, revisão obrigatória** | Vídeo do semestre, curta LEGO, legenda automática da apresentação de 21/11 | Mostrar um trecho legendado e um termo técnico que a transcrição errou | _a preencher_ |
+
+**Fechamento:** o que ficou como regra para a dupla (checklist de verificação) e os links das ferramentas.
+
+**O que só vocês podem preencher:** os prompts exatos de cada caso (estão nas conversas) e a estimativa de tempo economizado. Uma forma honesta: "fazer à mão levaria X; com IA levou Y, mais Z de revisão".
 
 ## Material real do semestre que pode virar a apresentação
 
