@@ -24,7 +24,7 @@ Montada a partir dos commits dos repositórios e das conversas registradas. Data
 | 24–26/11/2026 | LIAA | Revisão humana cega das 400 imagens da 2ª fonte; negativos difíceis (Etapa 14); robustez: cor, cinza, Grad-CAM, pares por CLIP (Etapa 15); privacidade e versão pública v1.0 (Etapa 16); DATASHEET e guia de rotulagem | commits |
 | 26/11/2026 | LIAA | Site em três idiomas; vídeo do semestre | commits |
 | 30/11/2026 | LIAA + LEAS | Feedback do professor: dependência de cor como achado central; próximos experimentos | [feedback](enunciados/feedback_professor_30-11.md) |
-| 30/11/2026 | LIAA | Etapa 17 (experimento de cor) preparada; README e site alinhados ao DATASHEET | commit |
+| 30/11/2026 | LIAA | Etapa 17: treino com aumento de cor; recall em cinza 25% → 88%, pôr do sol 22% → 11% | commits |
 
 ## Próximas datas
 

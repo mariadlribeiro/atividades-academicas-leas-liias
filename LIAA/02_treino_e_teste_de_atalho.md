@@ -60,7 +60,7 @@ O professor destacou, no feedback de 30/11, que este é o resultado **mais impor
 
 Pedido do professor em 30/11. Um experimento de cada vez, sempre comparando com o treino atual:
 
-1. **(a) Aumento de cor — pronto para rodar.** Mesmo treino, mais variação forte de matiz e saturação e 25% das imagens em cinza, só no treino. Comandos, na raiz do `dataset_ignis_alert`:
+1. **(a) Aumento de cor — rodado em 30/11 (resultado abaixo).** Mesmo treino, mais variação forte de matiz e saturação e 25% das imagens em cinza, só no treino. Comandos, na raiz do `dataset_ignis_alert`:
    ```powershell
    .\.venv\Scripts\python.exe scripts\12_treinar.py --rede efficientnet_b0 --aumento cor
    .\.venv\Scripts\python.exe scripts\14b_avaliar_negativos.py --revisao relatorios\14_negativos\revisao_negativos_preenchida.csv --redes efficientnet_b0 --sufixo cor
@@ -68,6 +68,34 @@ Pedido do professor em 30/11. Um experimento de cada vez, sempre comparando com 
    .\.venv\Scripts\python.exe scripts\17_comparar_cor.py
    ```
    O treino leva até ~1 h na CPU. O número a acompanhar é o **alarme falso no pôr do sol, sem perder recall de fogo no teste principal**.
+### Resultado de (a), rodado em 30/11/2026 (EfficientNet-B0, semente 42, 61,7 min na CPU)
+
+| Medida | Treino atual | Aumento de cor |
+|---|---|---|
+| Limiar calibrado na validação | 0,227 | 0,500 |
+| Fogo perdido no teste (de 112) | 1 | 1 |
+| Alarme falso no teste (de 95) | 1 | **3** |
+| F2 no teste | 99,1% | 98,8% |
+| **Recall de fogo em tons de cinza** | **25,0%** | **88,4%** |
+| Alarme falso, negativos difíceis | 14/128 = 10,9% | 8/128 = 6,2% |
+| **Alarme falso no pôr do sol** | **6/27 = 22,2%** (10,6–40,8%) | **3/27 = 11,1%** (3,9–28,1%) |
+| Luzes à noite | 4/42 = 9,5% | 4/42 = 9,5% |
+
+**Efeito do limiar × efeito do treino** (mesmo limiar aplicado às duas versões; `relatorios/17_cor/efficientnet_b0/mesmo_limiar.csv`):
+
+| Treino | Limiar | Fogo perdido (teste) | Alarme falso (teste) | Pôr do sol | Difíceis | Fogo perdido em cinza |
+|---|---|---|---|---|---|---|
+| atual | 0,227 | 1 | 1 | 6/27 | 14/128 | 84/112 |
+| atual | 0,500 | **3** | 0 | 3/27 | 6/128 | 109/112 |
+| cor | 0,227 | 0 | 3 | 4/27 | 16/128 | 5/112 |
+| cor | 0,500 | 1 | 3 | 3/27 | 8/128 | 13/112 |
+
+**Leitura:**
+1. **A dependência exclusiva de cor caiu muito, e isso é claro:** em cinza, o recall subiu de 25% para 88%. A rede passou a usar também forma e textura.
+2. **A queda no pôr do sol (22% → 11%) ainda não é conclusiva.** Os intervalos se sobrepõem, e boa parte da queda vem do limiar mais alto: com o mesmo limiar de 0,5, o treino atual também dá 3/27 no pôr do sol, mas perde 3 incêndios no teste. O ganho real do aumento de cor é que ele **sustenta o limiar mais alto sem perder recall** (1 fogo perdido). Com só 27 fotos de pôr do sol, isso precisa ser confirmado com mais imagens (item 4 do feedback).
+3. **Custo:** 2 alarmes falsos a mais no teste principal (1 → 3), dentro da variação observada só por troca de semente (1 a 5).
+4. Uma única semente. Para afirmar a melhora, repetir com as sementes 7 e 2026, como na campanha `sementes`.
+
 2. **(b) Negativos laranja no treino** (pôr do sol, nascer do sol, luzes de cidade, outono), separados dos que ficam para teste. A fazer depois de (a).
 3. Depois de cada mudança: repetir o teste em cinza, os negativos difíceis e o Grad-CAM.
 
