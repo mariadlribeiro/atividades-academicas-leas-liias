@@ -35,7 +35,7 @@ Anexe `HISTORICO_ACADEMICO.md` e `INSTRUCOES_PARA_IA.md` (ou cole o link deste r
 |---|---|---|---|
 | LIAA | Dataset do Ignis Alert (13 etapas, 1.388 imagens) | Concluída | [LIAA/01_dataset_ignis_alert.md](LIAA/01_dataset_ignis_alert.md) |
 | LIAA | Treino de 3 redes, teste de atalho, negativos difíceis e robustez (cor, cinza, Grad-CAM) | Concluída | [LIAA/02_treino_e_teste_de_atalho.md](LIAA/02_treino_e_teste_de_atalho.md) |
-| LIAA | Experimento para reduzir a dependência de cor (Etapa 17) | Aumento de cor rodado em 30/11; negativos laranja a fazer | [LIAA/02_treino_e_teste_de_atalho.md](LIAA/02_treino_e_teste_de_atalho.md) |
+| LIAA | Experimento para reduzir a dependência de cor (Etapa 17) | Aumento de cor confirmado com 3 sementes (1º/12); negativos laranja a fazer | [LIAA/02_treino_e_teste_de_atalho.md](LIAA/02_treino_e_teste_de_atalho.md) |
 | LIAA | Vídeos (retrospectiva de 2 min e curta em estilo LEGO) | Retrospectiva no site; curta LEGO a confirmar | [LIAA/03_videos.md](LIAA/03_videos.md) |
 | LIAA + LEAS | Apresentação final (21/11/2026) | Apresentada; gravação legendada | [LIAA/04_apresentacao_final.md](LIAA/04_apresentacao_final.md) |
 | LEAS | Tarefa 7: LLMs reproduzem os selos de um artefato? | Entregue (set. 2026) | [LEAS/01_tarefa_7.md](LEAS/01_tarefa_7.md) |

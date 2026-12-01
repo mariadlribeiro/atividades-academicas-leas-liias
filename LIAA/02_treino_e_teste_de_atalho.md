@@ -96,6 +96,27 @@ Pedido do professor em 30/11. Um experimento de cada vez, sempre comparando com 
 3. **Custo:** 2 alarmes falsos a mais no teste principal (1 → 3), dentro da variação observada só por troca de semente (1 a 5).
 4. Uma única semente. Para afirmar a melhora, repetir com as sementes 7 e 2026, como na campanha `sementes`.
 
+### Confirmação com três sementes (1º/12/2026)
+
+Mesma receita, só a semente muda (42, 7 e 2026), nos dois grupos. Média e, entre parênteses, o menor e o maior valor:
+
+| Medida | Treino atual (3 sementes) | Aumento de cor (3 sementes) | As faixas se separam? |
+|---|---|---|---|
+| **Alarme falso no pôr do sol** (27 fotos) | **25,9%** (18,5–37,0%) | **8,6%** (0,0–14,8%) | **Sim** |
+| **Recall de fogo em tons de cinza** | **41,1%** (25,0–64,3%) | **91,7%** (88,4–96,4%) | **Sim** |
+| Alarme falso, todos os negativos difíceis | 17,2% (10,9–20,3%) | 9,4% (3,9–18,0%) | Não |
+| Alarme falso, luzes à noite | 24,6% (9,5–35,7%) | 14,3% (4,8–28,6%) | Não |
+| Recall de fogo, teste principal | 99,4% (99,1–100%) | 98,5% (96,4–100%) | Não |
+| Fogo perdido no teste (de 112) | 0,7 (0–1) | 1,7 (0–4) | Não |
+| Alarme falso no teste (de 95) | 2,3 (1–5) | 3,0 (1–5) | Não |
+
+**Conclusão para a apresentação:**
+1. **O aumento de cor reduziu a dependência exclusiva da cor.** Nas três sementes, a pior rede com aumento de cor ainda vê em cinza mais incêndios (88%) que a melhor sem ele (64%).
+2. **O alarme falso no pôr do sol caiu de ~26% para ~9%**, e a pior semente com aumento de cor (14,8%) ficou abaixo da melhor sem ele (18,5%). Com o mesmo conjunto de 27 fotos nas seis redes, é um resultado consistente, mas ainda pequeno: ampliar o pôr do sol para ~100 fotos (item 4 do feedback) continua necessário.
+3. **Não houve ganho claro em luzes à noite**, que passa a ser o próximo alvo (negativos noturnos no treino).
+4. **Custo a vigiar:** uma das três sementes com aumento de cor perdeu 4 incêndios no teste principal (96,4% de recall). Na média, a diferença de recall (99,4% × 98,5%) está dentro da variação por semente, mas o critério do professor é não perder recall; por isso o próximo passo deve olhar o recall de cada semente, não só a média.
+5. **A semente muda muito o resultado** (fogo perdido de 0 a 4; limiar calibrado de 0,17 a 0,5). Comparar redes ou receitas com uma semente só não é confiável; isso também é uma lição para a apresentação.
+
 2. **(b) Negativos laranja no treino** (pôr do sol, nascer do sol, luzes de cidade, outono), separados dos que ficam para teste. A fazer depois de (a).
 3. Depois de cada mudança: repetir o teste em cinza, os negativos difíceis e o Grad-CAM.
 

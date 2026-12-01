@@ -25,6 +25,7 @@ Montada a partir dos commits dos repositórios e das conversas registradas. Data
 | 26/11/2026 | LIAA | Site em três idiomas; vídeo do semestre | commits |
 | 30/11/2026 | LIAA + LEAS | Feedback do professor: dependência de cor como achado central; próximos experimentos | [feedback](enunciados/feedback_professor_30-11.md) |
 | 30/11/2026 | LIAA | Etapa 17: treino com aumento de cor; recall em cinza 25% → 88%, pôr do sol 22% → 11% | commits |
+| 1º/12/2026 | LIAA | Etapa 17 com 3 sementes por grupo: pôr do sol ~26% → ~9%, cinza ~41% → ~92% (faixas separadas) | commits |
 
 ## Próximas datas
 

@@ -35,7 +35,7 @@ Mais uma vez, parabéns, Maria de Lurdes e Maria Heduarda! Responder a uma avali
 | # | Ponto | O que foi feito | Situação |
 |---|---|---|---|
 | 1 | Dependência de cor como achado central | Registrado como conclusão principal em [LIAA/02](../LIAA/02_treino_e_teste_de_atalho.md) | A levar para a apresentação |
-| 2 | Experimento para reduzir a dependência de cor | **(a) aumento de cor, rodado em 30/11:** recall em cinza 25% → 88%; pôr do sol 22% → 11% (intervalos se sobrepõem; parte vem do limiar); recall no teste igual; alarme falso no teste 1 → 3. Detalhes em [LIAA/02](../LIAA/02_treino_e_teste_de_atalho.md). (b) negativos laranja no treino: a fazer | (a) feito; (b) a fazer |
+| 2 | Experimento para reduzir a dependência de cor | **(a) aumento de cor, confirmado com 3 sementes em 1º/12:** pôr do sol ~26% → ~9% e recall em cinza ~41% → ~92%, com as faixas das sementes separadas; luzes à noite sem ganho claro; uma semente perdeu 4 incêndios no teste. Detalhes em [LIAA/02](../LIAA/02_treino_e_teste_de_atalho.md). (b) negativos laranja no treino: a fazer | (a) feito; (b) a fazer |
 | 3 | Conjunto externo, de outra fonte (100–200 imagens) | — | A fazer |
 | 4 | Ampliar pôr do sol e faróis para ~100 imagens cada | — | A fazer |
 | 5 | Agrupar os 34 pares de mesma cena / mesmo incêndio na divisão | Já previsto no DATASHEET para a v1.2 | A fazer |
