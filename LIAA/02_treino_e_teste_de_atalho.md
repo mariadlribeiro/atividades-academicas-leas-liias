@@ -117,6 +117,8 @@ Mesma receita, só a semente muda (42, 7 e 2026), nos dois grupos. Média e, ent
 4. **Custo a vigiar:** uma das três sementes com aumento de cor perdeu 4 incêndios no teste principal (96,4% de recall). Na média, a diferença de recall (99,4% × 98,5%) está dentro da variação por semente, mas o critério do professor é não perder recall; por isso o próximo passo deve olhar o recall de cada semente, não só a média.
 5. **A semente muda muito o resultado** (fogo perdido de 0 a 4; limiar calibrado de 0,17 a 0,5). Comparar redes ou receitas com uma semente só não é confiável; isso também é uma lição para a apresentação.
 
+**Grad-CAM depois do aumento de cor (1º/12, semente 42):** nos acertos com fogo, o calor continua na chama (62%, antes 60%). No pôr do sol, os alarmes caíram de 6 para 3. Os 3 que deixaram de dar alarme eram os de céu mais laranja (calor em cor de chama de 60% a 86%). Os 3 que restam têm probabilidade logo acima do limiar (0,50 a 0,57), e o calor neles ainda cai no laranja (58%, antes 65%). **Resposta à pergunta 2 do professor:** sim, nos alarmes que sobraram a rede ainda olha o céu laranja. Isso aponta para o passo (b).
+
 2. **(b) Negativos laranja no treino** (pôr do sol, nascer do sol, luzes de cidade, outono), separados dos que ficam para teste. A fazer depois de (a).
 3. Depois de cada mudança: repetir o teste em cinza, os negativos difíceis e o Grad-CAM.
 
